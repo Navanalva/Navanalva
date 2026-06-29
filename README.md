@@ -1,7 +1,13 @@
 ## Hi there
 I'm Navan Alva, a final-year Mechanical Engineering student from India.
+
+
 Passionate about building engineering and programming projects while continuously learning new technologies.
+
+
 I enjoy solving real-world problems through design, creativity, and practical solutions.
+
+
 Always curious to learn, improve, and collaborate on meaningful projects.
 <!--
 **Navanalva/Navanalva** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
